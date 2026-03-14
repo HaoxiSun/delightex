@@ -132,4 +132,239 @@ Purpose:
 
 The player sells the fish and receives coins.
 
+Coins are used for **upgrades and customization**.
+
+---
+
+# 7. Coin System
+
+Coins are the main currency.
+
+Players earn coins by:
+
+- Selling fish
+- Catching rare fish
+
+Coins allow players to **progress and unlock new equipment**.
+
+---
+
+# 8. Fishing Rod Upgrade System
+
+Fishing rods increase the chance of catching **rarer fish**.
+
+## Rod Types
+
+| Rod | Cost | Effect |
+|----|----|----|
+Basic Rod | Free | Normal probability |
+Lucky Rod | 200 coins | Slightly better rare chance |
+Golden Rod | 400 coins | Higher rare fish chance |
+Divine Rod | **1800 coins** | Best chance for rare fish |
+
+The **Divine Rod** is the most powerful rod and requires players to save many coins.
+
+---
+
+# 9. Example Probability Changes with Better Rods
+
+## Basic Rod
+
+| Fish | Chance |
+|----|----|
+Common | 50% |
+Uncommon | 30% |
+Rare | 15% |
+Legendary | 4% |
+Transcendent | 1% |
+
+---
+
+## Golden Rod
+
+| Fish | Chance |
+|----|----|
+Common | 45% |
+Uncommon | 30% |
+Rare | 18% |
+Legendary | 6% |
+Transcendent | 1% |
+
+---
+
+## Divine Rod
+
+| Fish | Chance |
+|----|----|
+Common | 40% |
+Uncommon | 30% |
+Rare | 20% |
+Legendary | 8% |
+Transcendent | 2% |
+
+The Divine Rod gives the **best chance of catching rare and legendary fish**.
+
+---
+
+# 10. Costume System
+
+Players can purchase costumes using coins.
+
+Costumes change the **appearance of the character** but do not affect gameplay.
+
+## Example Costumes
+
+| Costume | Cost |
+|------|------|
+Fishing Hat | 100 coins |
+Ocean Explorer Suit | 200 coins |
+Golden Fisher Outfit | 300 coins |
+
+Purpose:
+
+- Personalization
+- Fun visual rewards
+- Motivation to earn coins
+
+---
+
+# 11. Game Screens
+
+The game will contain several simple screens.
+
+## Start Screen
+
+Options:
+
+- Start Fishing
+- Shop
+- Fish Collection
+
+---
+
+## Fishing Screen
+
+Displays:
+
+- Math question
+- Input box for answer
+- Fishing rod
+- Ocean background
+- Coin counter
+
+---
+
+## Catch Result Screen
+
+Displays:
+
+- Fish caught
+- Keep button
+- Sell button
+
+---
+
+## Shop Screen
+
+Players can buy:
+
+- Fishing rods
+- Costumes
+
+---
+
+## Fish Collection Screen
+
+Displays all fish types and which ones the player has collected.
+
+This encourages players to **collect every fish**.
+
+---
+
+# 12. Educational Value
+
+This game helps students practice:
+
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+## Benefits
+
+- Improves calculation speed
+- Encourages repeated math practice
+- Makes learning fun through gameplay
+
+Students learn math **while playing an engaging game**.
+
+---
+
+# 13. Visual Design
+
+Recommended theme: **Ocean fishing adventure**
+
+## Visual Elements
+
+- Ocean background
+- Animated fish
+- Fishing rod animation
+- Coin icons
+
+## Style
+
+- Bright colors
+- Friendly cartoon graphics
+- Simple interface for young players
+
+---
+
+# 14. Sound Effects (Optional)
+
+Possible sounds include:
+
+- Water splash when fishing
+- Coin sound when selling fish
+- Correct answer sound
+- Special celebration sound for rare fish
+
+These effects make the game more exciting.
+
+---
+
+# 15. Programming Concepts Required
+
+To build this game in Delightex, the following programming concepts are needed.
+
+## Variables
+
+- `coins`
+- `rodType`
+- `fishType`
+- `fishValue`
+
+## Coding Concepts
+
+- User input
+- If / Else logic
+- Random number generation
+- Variables
+- Simple menu system
+
+These are **appropriate programming concepts for a Primary 5 student**.
+
+---
+
+# 16. Conclusion
+
+Math Fishing Adventure is an educational game that combines **math learning with a fun fishing experience**. Players solve math problems to catch fish, collect rare species, earn coins, and upgrade their fishing equipment.
+
+The game encourages students to:
+
+- Practice mathematics
+- Think strategically
+- Enjoy learning through gameplay
+
+By combining **education, randomness, collection mechanics, and customization**, the project demonstrates creativity and strong game design suitable for a **Primary 5 coding competition**.
+
 Example logic:
